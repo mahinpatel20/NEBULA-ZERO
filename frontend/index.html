@@ -431,6 +431,7 @@
   <div class="alert-feed" id="alert-feed"></div>
 </div>
 
+
 <script>
 let allNodes = [], allLinks = [];
 let currentFilter = 'all', typeFilter = 'all';
@@ -439,7 +440,7 @@ let simulation, svg, g, zoomBehavior;
 
 async function fetchData() {
   try {
-    const r = await fetch('http://localhost:5000/api/graph', { signal: AbortSignal.timeout(3000) });
+    const r = await fetch('https://nebula-zero.onrender.com/api/graph', { signal: AbortSignal.timeout(3000) });
     return await r.json();
   } catch {
     return generateMockData();
@@ -448,7 +449,7 @@ async function fetchData() {
 
 async function fetchStats() {
   try {
-    const r = await fetch('http://localhost:5000/api/stats', { signal: AbortSignal.timeout(3000) });
+    const r = await fetch('https://nebula-zero.onrender.com/api/stats', { signal: AbortSignal.timeout(3000) });
     return await r.json();
   } catch {
     return {
