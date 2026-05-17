@@ -10,9 +10,8 @@ load_dotenv()
 
 app = Flask(__name__)
 CORS(app)
-
-ABUSEIPDB_KEY = os.getenv("ABUSEIPDB_API_KEY", "")
-VIRUSTOTAL_KEY = os.getenv("VIRUSTOTAL_API_KEY", "")
+ABUSEIPDB_KEY  = "90d329eeb0ba83d5c11e0eabe236559ac06ac1ebee9b273b58ae0254099205d9248feb6b0fa5b071"
+VIRUSTOTAL_KEY = "c2bfca5bfb336effabe8ae642f44cbba0dd46de1258ac5bd48cfaa4f3c35967a"
 
 def generate_mock_nodes(count=30):
     node_types = ["server", "client", "gateway", "unknown"]
